@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# audio and model files stay out of git
+*.wav
+*.flac
+*.mp3
+*.onnx
+*.pt
+*.pth
+!engine/tests/fixtures/**
+.firebase/
+serviceAccount*.json
