@@ -16,7 +16,7 @@ Build only this until its gate is met:
 
 Gate to v0.2: drum MIDI opens correctly in Ableton Live and Logic Pro on 20 real Suno drum stems; first paying users.
 
-Later releases (do not start without being asked): v0.2 bass/leads + key; v0.3 chords/pads, chord track, variable tempo map, in-browser editor; v0.4 Gemini prompt control, instrument detection, auto-separation of mixed stems, multi-stem song projects, provenance report; v1.0 `.als` and DAWproject export, 3D layer view, own-model training.
+Later releases (do not start without being asked): v0.2 bass/leads + key; v0.3 chords/pads, chord track, variable tempo map, in-browser editor (waveform + MIDI dual view, playhead, markers, mark in/out regions); v0.4 Gemini prompt control (including marker and region prompts with diff review: Gemini returns an edit plan of deterministic MIDI operations or an engine re-run, never raw note timings), instrument detection, auto-separation of mixed stems, multi-stem song projects, provenance report; v1.0 `.als` and DAWproject export, 3D layer view, own-model training.
 
 ## Stack
 
