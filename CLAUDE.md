@@ -28,6 +28,14 @@ Later releases (do not start without being asked): v0.2 bass/leads + key; v0.3 c
 - Gemini API (later, v0.4): prompt → job config, section labels, reports. Never use an LLM for note timing.
 - Analytics: PostHog. Cost tracking: BigQuery. Errors: Sentry.
 
+## Design
+
+- Look: Pacific Night (`docs/design-direction.md`). Design system: "MidiReef" (Claude design system artifact, https://claude.ai/artifact/9RyRYsvLPoRnBepbCCZFbL).
+- Use the tokens in `docs/design/tokens.json` / `docs/design/tokens.css` for every colour, font, spacing, radius and shadow. No hard-coded hex values in components except hero art that must stay dark in both themes.
+- Night is the default theme for the app; Day is for marketing pages and print.
+- Fonts: Space Grotesk (display), Inter (UI), JetBrains Mono (BPM, key, positions, timecode).
+- Coral only ever means time or change (playhead, in/out, removed notes). Glow (teal) marks musical and active things.
+
 ## Rules
 
 ### Money and credits
